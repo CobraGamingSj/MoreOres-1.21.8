@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "#moreores:rare/crystallized",
+    "a": "minecraft:arrow"
+  },
+  "pattern": [
+    "###",
+    "#a#",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "moreores:gem_arrow"
+  }
+}
