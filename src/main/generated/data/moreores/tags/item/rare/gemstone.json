@@ -7,6 +7,7 @@
     "moreores:blue_garnet",
     "moreores:pink_garnet",
     "moreores:green_garnet",
+    "moreores:kyawthuite",
     "moreores:topaz",
     "moreores:white_topaz",
     "moreores:peridot",
@@ -14,6 +15,19 @@
     "moreores:pyrope",
     "minecraft:lapis_lazuli",
     "minecraft:quartz",
-    "minecraft:diamond"
+    "minecraft:diamond",
+    "moreores:crimson_garnet",
+    "moreores:crystallite",
+    "moreores:alexandrite",
+    "moreores:orange_zircon",
+    "moreores:opal",
+    "moreores:quartsidian",
+    "moreores:kashmir_sapphire",
+    "moreores:radiant_amethyst",
+    "moreores:limestone",
+    "moreores:moonstone",
+    "moreores:red_beryl",
+    "moreores:grandidierite",
+    "moreores:crystal_of_eclipse"
   ]
 }
