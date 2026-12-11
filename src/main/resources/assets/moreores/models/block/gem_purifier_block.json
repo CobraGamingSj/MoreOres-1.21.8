@@ -1,5 +1,5 @@
 {
-	"format_version": "1.21.11",
+	"format_version": "1.21.6",
 	"credit": "Made with Blockbench",
 	"parent": "minecraft:block/block",
 	"textures": {
@@ -128,12 +128,12 @@
 			"to": [16, 14, 16],
 			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
-				"north": {"uv": [8, 12, 16, 16], "texture": "body"},
-				"east": {"uv": [8, 0, 16, 4], "texture": "body"},
-				"south": {"uv": [8, 4, 16, 8], "texture": "body"},
-				"west": {"uv": [8, 8, 16, 12], "texture": "body"},
-				"up": {"uv": [8, 8, 0, 0], "rotation": 90, "texture": "body"},
-				"down": {"uv": [8, 8, 0, 16], "rotation": 270, "texture": "body"}
+				"north": {"uv": [8, 12, 16, 16], "texture": "#body"},
+				"east": {"uv": [8, 0, 16, 4], "texture": "#body"},
+				"south": {"uv": [8, 4, 16, 8], "texture": "#body"},
+				"west": {"uv": [8, 8, 16, 12], "texture": "#body"},
+				"up": {"uv": [8, 8, 0, 0], "rotation": 90, "texture": "#body"},
+				"down": {"uv": [8, 8, 0, 16], "rotation": 270, "texture": "#body"}
 			}
 		},
 		{
