@@ -50,6 +50,7 @@ public class ModOrePlacedFeatures {
     public static final RegistryKey<PlacedFeature> ORE_PYROPE = ModPlacedFeatures.of("ore_pyrope");
     public static final RegistryKey<PlacedFeature> ORE_PYROPE_MEDIUM = ModPlacedFeatures.of("ore_pyrope_medium");
     public static final RegistryKey<PlacedFeature> ORE_PYROPE_LARGE = ModPlacedFeatures.of("ore_pyrope_large");
+    public static final RegistryKey<PlacedFeature> ORE_ECLIPSE_GEM = ModPlacedFeatures.of("ore_eclipse_gem");
 
     private static List<PlacementModifier> modifiers(PlacementModifier countModifier, PlacementModifier heightModifier) {
         return List.of(countModifier, SquarePlacementModifier.of(), heightModifier, BiomePlacementModifier.of());
@@ -98,15 +99,16 @@ public class ModOrePlacedFeatures {
         RegistryEntry<ConfiguredFeature<?, ?>> registryEntry50 = placedFeatureRegisterableRegistryLookup.getOrThrow(ModOreConfiguredFeatures.ORE_PYROPE_SMALL);
         RegistryEntry<ConfiguredFeature<?, ?>> registryEntry51 = placedFeatureRegisterableRegistryLookup.getOrThrow(ModOreConfiguredFeatures.ORE_PYROPE_LARGE);
         RegistryEntry<ConfiguredFeature<?, ?>> registryEntry52 = placedFeatureRegisterableRegistryLookup.getOrThrow(ModOreConfiguredFeatures.ORE_PYROPE_MEDIUM);
+        RegistryEntry<ConfiguredFeature<?, ?>> registryEntry53 = placedFeatureRegisterableRegistryLookup.getOrThrow(ModOreConfiguredFeatures.ORE_ECLIPSE_GEM);
 
         PlacedFeatures.register(
                 placedFeatureRegisterable,
                 ORE_RUBY,
                 registryEntry20,
-                modifiersWithCount(8,HeightRangePlacementModifier.trapezoid(YOffset.aboveBottom(-20), YOffset.aboveBottom(76)))
+                modifiersWithCount(5,HeightRangePlacementModifier.trapezoid(YOffset.aboveBottom(-20), YOffset.aboveBottom(76)))
         );
         PlacedFeatures.register(
-                placedFeatureRegisterable, ORE_RUBY_MEDIUM, registryEntry21, modifiersWithCount(9,HeightRangePlacementModifier.uniform(YOffset.fixed(-64), YOffset.fixed(-4)))
+                placedFeatureRegisterable, ORE_RUBY_MEDIUM, registryEntry21, modifiersWithCount(5,HeightRangePlacementModifier.uniform(YOffset.fixed(-64), YOffset.fixed(-4)))
         );
         PlacedFeatures.register(
                 placedFeatureRegisterable,
@@ -127,7 +129,7 @@ public class ModOrePlacedFeatures {
                 placedFeatureRegisterable,
                 ORE_SAPPHIRE_LARGE,
                 registryEntry25,
-                modifiersWithRarity(8, HeightRangePlacementModifier.trapezoid(YOffset.aboveBottom(-20), YOffset.aboveBottom(72)))
+                modifiersWithRarity(5, HeightRangePlacementModifier.trapezoid(YOffset.aboveBottom(-20), YOffset.aboveBottom(72)))
         );
         PlacedFeatures.register(
                 placedFeatureRegisterable,
@@ -166,7 +168,7 @@ public class ModOrePlacedFeatures {
                 modifiersWithCount(5,HeightRangePlacementModifier.trapezoid(YOffset.aboveBottom(-20), YOffset.aboveBottom(70)))
         );
         PlacedFeatures.register(
-                placedFeatureRegisterable, ORE_PINK_GARNET_MEDIUM, registryEntry33, modifiersWithCount(7,HeightRangePlacementModifier.uniform(YOffset.fixed(-64), YOffset.fixed(-4)))
+                placedFeatureRegisterable, ORE_PINK_GARNET_MEDIUM, registryEntry33, modifiersWithCount(5,HeightRangePlacementModifier.uniform(YOffset.fixed(-64), YOffset.fixed(-4)))
         );
         PlacedFeatures.register(
                 placedFeatureRegisterable,
@@ -181,7 +183,7 @@ public class ModOrePlacedFeatures {
                 modifiersWithCount(5,HeightRangePlacementModifier.trapezoid(YOffset.aboveBottom(-20), YOffset.aboveBottom(71)))
         );
         PlacedFeatures.register(
-                placedFeatureRegisterable, ORE_GREEN_GARNET_MEDIUM, registryEntry36, modifiersWithCount(7,HeightRangePlacementModifier.uniform(YOffset.fixed(-64), YOffset.fixed(-4)))
+                placedFeatureRegisterable, ORE_GREEN_GARNET_MEDIUM, registryEntry36, modifiersWithCount(5,HeightRangePlacementModifier.uniform(YOffset.fixed(-64), YOffset.fixed(-4)))
         );
         PlacedFeatures.register(
                 placedFeatureRegisterable,
@@ -195,7 +197,7 @@ public class ModOrePlacedFeatures {
                 registryEntryX,
                 List.of(
                         CountPlacementModifier.of(2),
-                        RarityFilterPlacementModifier.of(7), // very rare in stone
+                        RarityFilterPlacementModifier.of(5), // very rare in stone
                         SquarePlacementModifier.of(),
                         HeightRangePlacementModifier.trapezoid(
                                 YOffset.fixed(-32),
@@ -210,7 +212,7 @@ public class ModOrePlacedFeatures {
                 registryEntryX,
                 List.of(
                         CountPlacementModifier.of(1),
-                        RarityFilterPlacementModifier.of(8), // deepslate
+                        RarityFilterPlacementModifier.of(5), // deepslate
                         SquarePlacementModifier.of(),
                         HeightRangePlacementModifier.trapezoid(
                                 YOffset.fixed(-64),
@@ -226,13 +228,13 @@ public class ModOrePlacedFeatures {
                 modifiersWithCount(5,HeightRangePlacementModifier.trapezoid(YOffset.aboveBottom(-20), YOffset.aboveBottom(52)))
         );
         PlacedFeatures.register(
-                placedFeatureRegisterable, ORE_TOPAZ_MEDIUM, registryEntry39, modifiersWithCount(7,HeightRangePlacementModifier.uniform(YOffset.fixed(-64), YOffset.fixed(-4)))
+                placedFeatureRegisterable, ORE_TOPAZ_MEDIUM, registryEntry39, modifiersWithCount(5,HeightRangePlacementModifier.uniform(YOffset.fixed(-64), YOffset.fixed(-4)))
         );
         PlacedFeatures.register(
                 placedFeatureRegisterable,
                 ORE_TOPAZ_LARGE,
                 registryEntry40,
-                modifiersWithRarity(7,HeightRangePlacementModifier.trapezoid(YOffset.aboveBottom(-20), YOffset.aboveBottom(56)))
+                modifiersWithRarity(5,HeightRangePlacementModifier.trapezoid(YOffset.aboveBottom(-20), YOffset.aboveBottom(56)))
         );
         PlacedFeatures.register(
                 placedFeatureRegisterable,
@@ -241,7 +243,7 @@ public class ModOrePlacedFeatures {
                 modifiersWithCount(5,HeightRangePlacementModifier.trapezoid(YOffset.aboveBottom(-20), YOffset.aboveBottom(67)))
         );
         PlacedFeatures.register(
-                placedFeatureRegisterable, ORE_WHITE_TOPAZ_MEDIUM, registryEntry42,modifiersWithCount(7,HeightRangePlacementModifier.uniform(YOffset.fixed(-64), YOffset.fixed(-4)))
+                placedFeatureRegisterable, ORE_WHITE_TOPAZ_MEDIUM, registryEntry42,modifiersWithCount(5,HeightRangePlacementModifier.uniform(YOffset.fixed(-64), YOffset.fixed(-4)))
         );
         PlacedFeatures.register(
                 placedFeatureRegisterable,
@@ -256,7 +258,7 @@ public class ModOrePlacedFeatures {
                 modifiersWithCount(5,HeightRangePlacementModifier.trapezoid(YOffset.aboveBottom(-20), YOffset.aboveBottom(62)))
         );
         PlacedFeatures.register(
-                placedFeatureRegisterable, ORE_PERIDOT_MEDIUM, registryEntry45, modifiersWithCount(7,HeightRangePlacementModifier.uniform(YOffset.fixed(-64), YOffset.fixed(-4)))
+                placedFeatureRegisterable, ORE_PERIDOT_MEDIUM, registryEntry45, modifiersWithCount(5,HeightRangePlacementModifier.uniform(YOffset.fixed(-64), YOffset.fixed(-4)))
         );
         PlacedFeatures.register(
                 placedFeatureRegisterable,
@@ -271,7 +273,7 @@ public class ModOrePlacedFeatures {
                 modifiersWithCount(5,HeightRangePlacementModifier.trapezoid(YOffset.aboveBottom(-20), YOffset.aboveBottom(73)))
         );
         PlacedFeatures.register(
-                placedFeatureRegisterable, ORE_JADE_MEDIUM, registryEntry48, modifiersWithCount(7,HeightRangePlacementModifier.uniform(YOffset.fixed(-64), YOffset.fixed(-4)))
+                placedFeatureRegisterable, ORE_JADE_MEDIUM, registryEntry48, modifiersWithCount(5,HeightRangePlacementModifier.uniform(YOffset.fixed(-64), YOffset.fixed(-4)))
         );
         PlacedFeatures.register(
                 placedFeatureRegisterable,
@@ -293,6 +295,21 @@ public class ModOrePlacedFeatures {
                 ORE_PYROPE_LARGE,
                 registryEntry52,
                 modifiersWithRarity(5, HeightRangePlacementModifier.trapezoid(YOffset.aboveBottom(-20), YOffset.aboveBottom(72)))
+        );
+        PlacedFeatures.register(
+                placedFeatureRegisterable,
+                ORE_ECLIPSE_GEM,
+                registryEntry53,
+                List.of(
+                        CountPlacementModifier.of(3),
+                        RarityFilterPlacementModifier.of(8), // very rare in stone
+                        SquarePlacementModifier.of(),
+                        HeightRangePlacementModifier.trapezoid(
+                                YOffset.fixed(-20),
+                                YOffset.fixed(40)
+                        ),
+                        BiomePlacementModifier.of()
+                )
         );
     }
 }
